@@ -4,6 +4,11 @@
 Researching and building practical AI products, 24/7 operational automation, and privacy-first agentic systems at **[hiai.vn](https://hiai.vn)**.
 
 ---
+### Commit Activity
+
+![HiAI Labs Commit Activity](./contributions.svg)
+
+---
 
 ### Product Ecosystem
 
